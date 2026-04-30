@@ -116,11 +116,17 @@ flowchart TD
 
 ## Prints
 
-Espaço reservado para prints da aplicação:
+### Tela inicial/listagem
 
-- Tela inicial/listagem: `docs/prints/home.png`
-- Página de detalhes: `docs/prints/detalhes.png`
-- Estado de busca/filtro: `docs/prints/filtros.png`
+![Tela inicial da PokéPedia](docs/prints/home.png.png)
+
+### Página de detalhes
+
+![Página de detalhes de um Pokémon](docs/prints/detalhes.png.png)
+
+### Busca e filtro
+
+![Tela com busca e filtro por tipo](docs/prints/filtros.png.png)
 
 ## Preparação para GitHub
 
