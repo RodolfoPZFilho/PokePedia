@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import PokemonTypeBadge from '../components/PokemonTypeBadge.jsx';
 import StatusMessage from '../components/StatusMessage.jsx';
 import { usePokemonDetails } from '../hooks/usePokemonDetails.js';
+import { getThemeByTypes } from '../services/pokemonTheme.js';
 
 const statLabels = {
   hp: 'HP',
@@ -39,8 +40,18 @@ export default function PokemonDetails() {
     );
   }
 
+  const theme = getThemeByTypes(pokemon.types);
+
   return (
-    <div className="page">
+    <div
+      className="page detail-page"
+      style={{
+        '--pokemon-main': theme.main,
+        '--pokemon-glow': theme.glow,
+        '--pokemon-secondary': theme.secondary,
+        '--pokemon-shadow': theme.shadow,
+      }}
+    >
       <Link className="back-link" to="/">Voltar ao catálogo</Link>
 
       <section className="details-panel">
@@ -85,7 +96,7 @@ export default function PokemonDetails() {
                 <div className="stat-row" key={stat.name}>
                   <span>{statLabels[stat.name] || stat.name}</span>
                   <div className="stat-bar" aria-hidden="true">
-                    <span style={{ width: `${Math.min(stat.value, 160) / 160 * 100}%` }} />
+                    <span style={{ width: `${(Math.min(stat.value, 160) / 160) * 100}%` }} />
                   </div>
                   <strong>{stat.value}</strong>
                 </div>

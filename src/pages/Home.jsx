@@ -19,13 +19,21 @@ export default function Home() {
   return (
     <div className="page">
       <section className="hero">
-        <div className="hero-content">
+        <div className="hero-content hero-content-centered">
           <p className="eyebrow">PokéAPI Explorer</p>
           <h1>PokéPedia</h1>
+        </div>
+
+        <div className="hero-meta" aria-label="Resumo da aplicação">
           <p>
-            Consulte os Pokémon da primeira geração, filtre por tipo e veja
-            detalhes completos consumidos diretamente da PokéAPI.
+            Consulte Pokémon da primeira geração, filtre por tipo e veja
+            detalhes completos direto da PokéAPI.
           </p>
+          <div>
+            <span>151 espécies</span>
+            <span>Busca + filtros</span>
+            <span>Rotas dinâmicas</span>
+          </div>
         </div>
       </section>
 
