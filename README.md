@@ -6,9 +6,9 @@ PokéPedia é uma aplicação React criada com Vite para consulta de Pokémon us
 
 - URL local: `http://localhost:5173`
 - URL para compartilhar na mesma rede: `http://192.168.100.140:5174`
-- URL de deploy via GitHub Pages após publicar o repositório: `https://rodolfopzfilho.github.io/PokePedia/`
+- URL de deploy via GitHub Pages: `https://rodolfopzfilho.github.io/PokePedia/`
 
-O projeto já possui workflow em `.github/workflows/deploy.yml`. Após subir para o GitHub, ative GitHub Pages usando GitHub Actions em `Settings > Pages`.
+O deploy pode ser publicado pela branch `gh-pages`, gerada a partir do build de produção.
 
 ## Funcionalidades
 
@@ -31,7 +31,7 @@ O projeto já possui workflow em `.github/workflows/deploy.yml`. Após subir par
 - React Router DOM
 - Axios
 - CSS puro organizado
-- GitHub Actions para deploy no GitHub Pages
+- GitHub Pages
 
 ## API Utilizada
 
@@ -77,8 +77,6 @@ npm run build
 
 ```text
 PokePedia/
-├── .github/
-│   └── workflows/
 ├── docs/
 │   └── prints/
 ├── public/
@@ -135,4 +133,4 @@ git remote add origin https://github.com/RodolfoPZFilho/PokePedia.git
 git push -u origin master
 ```
 
-Depois, no GitHub, habilite o deploy por GitHub Actions em `Settings > Pages`.
+Depois, publique a pasta `dist` na branch `gh-pages` e habilite o GitHub Pages em `Settings > Pages`, usando a branch `gh-pages` e a pasta `/`.
