@@ -8,6 +8,7 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 vite-dev*.log
+github-login*.log
 .DS_Store
 Thumbs.db
 .vscode
